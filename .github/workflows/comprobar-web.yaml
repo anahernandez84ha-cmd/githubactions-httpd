@@ -22,7 +22,7 @@ jobs:
               uses: actions/checkout@v6
             
             - name: descargar la imagen de apache
-              run: docker pull httpd :2.4
+              run: docker pull httpd:2.4
 
             - name: crear el contenedor con la imagen descargada de apache
               run: |
