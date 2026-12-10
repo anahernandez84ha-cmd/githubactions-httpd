@@ -36,7 +36,7 @@ jobs:
                      --retry-connrefused \
                      --retry-delay 2 \
                      --fail \
-                     httpd://localhost:8090/ \
+                     http://localhost:8090/ \
                      -o respuesta.html
 
             - name: Comprobar el contenido de la pagina
